@@ -68,6 +68,9 @@ jobs:
       name: docker
       needs: [ unit-testing , code-coverage ]
       runs-on : ubuntu-latest
+      permissions:
+        contents: read
+        packages: write
       steps:
          - name: checkout
            uses: actions/checkout@v4
